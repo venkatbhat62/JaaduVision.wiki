@@ -5,3 +5,4 @@ Many of the open source performance monitoring tools run an agent on host being 
 Architecture
 ![](https://github.com/venkatbhat62/JaaduVision/blob/main/JaaduVision%20Architecture%20With%20Proxy%20Server.jpg)
 
+![](https://github.com/venkatbhat62/JaaduVision/blob/main/JaaduVision%20Architecture%20No%20Proxy%20Server.jpg)
